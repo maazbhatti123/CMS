@@ -1,0 +1,7 @@
+# Build output and packages (rebuilt automatically)
+bin/
+obj/
+.vs/
+node_modules/
+dist/
+*.user
